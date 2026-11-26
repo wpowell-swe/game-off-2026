@@ -19,6 +19,7 @@ namespace ShiftJam
         private GameWorld _world;
         private readonly Campaign _campaign = new();
         private KeyboardState _prevKeys;
+        private bool _prevMouseDown;
         private float _stageIntro;     // seconds left on the stage-name banner
         private bool _ending;          // the whole campaign is finished
         private bool _title = true;    // showing the title screen
@@ -198,7 +199,11 @@ namespace ShiftJam
             // The text box: the world holds still while it is open.
             if (_dialogue.Active)
             {
-                _dialogue.Update(dt, confirm || Pressed(keys, Keys.J));
+                // A mouse click also advances, so a stuck key state in the browser cannot trap the player in the text box.
+                var mouse = Mouse.GetState();
+                bool click = mouse.LeftButton == ButtonState.Pressed && _prevMouseDown == false;
+                _prevMouseDown = mouse.LeftButton == ButtonState.Pressed;
+                _dialogue.Update(dt, confirm || Pressed(keys, Keys.J) || click);
                 return;
             }
 

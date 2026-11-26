@@ -72,8 +72,10 @@
     <script>
         function tickJS()
         {
-            window.theInstance.invokeMethod('TickDotNet');
+            // Reschedule first so one bad frame can never end the game loop.
             window.requestAnimationFrame(tickJS);
+            try { window.theInstance.invokeMethod('TickDotNet'); }
+            catch (e) { console.error('[tick] frame failed:', e); }
         }
 
         window.initRenderJS = (instance) =>
