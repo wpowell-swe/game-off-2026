@@ -25,7 +25,7 @@ def texture_entry(rel):
         "/processorParam:ColorKeyColor=255,0,255,255",
         "/processorParam:ColorKeyEnabled=False",
         "/processorParam:GenerateMipmaps=False",
-        "/processorParam:PremultiplyAlpha=False",
+        "/processorParam:PremultiplyAlpha=True",
         "/processorParam:ResizeToPowerOfTwo=False",
         "/processorParam:TextureFormat=Color",
         f"/build:{rel}",

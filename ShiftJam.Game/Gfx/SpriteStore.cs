@@ -76,7 +76,9 @@ namespace ShiftJam
             {
                 var c = data[i];
                 if (c.A == 0) { data[i] = Color.Transparent; continue; }
-                float lum = (0.299f * c.R + 0.587f * c.G + 0.114f * c.B) / 255f;
+                // Textures are built premultiplied (PremultiplyAlpha=True), so undo that to get the true colour for luminance.
+                float un = 255f / c.A;
+                float lum = Math.Min(1f, (0.299f * c.R + 0.587f * c.G + 0.114f * c.B) * un / 255f);
                 float p = Math.Clamp(lum, 0f, 1f) * (Ramp.Length - 1);
                 int lo = Math.Min((int)p, Ramp.Length - 2);
                 var m = Color.Lerp(Ramp[lo], Ramp[lo + 1], p - lo);
