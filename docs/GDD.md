@@ -1,6 +1,6 @@
-# ShiftJam: Game Design Document (draft 2)
+# Threshold: Game Design Document (draft 2)
 
-Working title: **Threshold** (rename freely). Game Off 2026, theme **SHIFT**.
+Title: **Threshold**. Started for Game Off 2026 (theme **SHIFT**), not submitted.
 
 > **Status:** draft 2, updated with your answers on scope, camera, Ki, enemy layout, tone and art. Items marked **[DECIDE]** are still open.
 

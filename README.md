@@ -1,9 +1,10 @@
-# ShiftJam
+# Threshold
 
-Our entry for [GitHub Game Off 2026](https://itch.io/jam/game-off-2026). Theme: **SHIFT**.
+Threshold is a game we started for [GitHub Game Off 2026](https://itch.io/jam/game-off-2026) (theme: **SHIFT**). It was made for fun and was never submitted to the jam.
 
 - **Play the latest build:** https://wpowell-swe.github.io/game-off-2026/ (rebuilt on every push to `main`)
-- **itch.io page:** _coming soon_
+
+The code and project files still use the original codename, `ShiftJam`.
 
 Built in C# with [KNI](https://github.com/kniEngine/kni), a MonoGame/XNA-compatible framework that can also target the web.
 
