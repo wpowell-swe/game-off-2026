@@ -50,3 +50,7 @@ Balance numbers, levels, on-screen text, the stage order and sprite sizes are pl
 - Code style is defined in `.editorconfig` (standard .NET conventions). Run `dotnet format ShiftJam.sln` before committing.
 - Keep commits small and push often. Use short-lived branches for anything that touches shared files.
 - Add every third-party asset to [CREDITS.md](CREDITS.md) when you add it.
+
+## License
+
+Copyright (c) 2026 William Powell and AsterViolet. All rights reserved. The source is public to view as a portfolio piece, not for reuse. See [LICENSE](LICENSE). Third-party components keep their own licenses (see [CREDITS.md](CREDITS.md)).
